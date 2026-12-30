@@ -2,6 +2,14 @@
 
 Dois tanques de combustível em pixel art na tela do Windows: a **sessão** e a **semana** do Claude Code. Eles mostram quanto resta do limite do seu plano.
 
+![Os tanques em vários níveis, do cheio ao quase vazio](docs/tanques.png)
+
+## Baixar
+
+[**Baixar o instalador**](https://github.com/Luiz-Henrique-Silva342/tanque-de-token/releases/latest/download/TanqueSetup.exe) para Windows de 64 bits, ou veja [todas as versões](https://github.com/Luiz-Henrique-Silva342/tanque-de-token/releases).
+
+Ele instala só para o usuário atual, sem administrador. Como não tem assinatura digital, o SmartScreen pode avisar: clique em **Mais informações** e em **Executar assim mesmo**. Depois, [ligue a leitura do limite](#ler-o-limite-do-claude).
+
 ## O que ele mostra
 
 A janela é pequena, sem bordas e fica sempre por cima das outras. Arraste para mudar de lugar.
@@ -50,13 +58,11 @@ A mesma mensagem pode aparecer várias vezes no registro. Cada `message.id` cont
 
 O programa só lê os registros locais, não os altera e não acessa a internet. Ele não guarda o texto das conversas. Grava apenas as próprias preferências, em `%LOCALAPPDATA%\Tanque\config.json`, o tipo e o lugar de um erro inesperado, em `erro.txt`, e o início com o Windows, se você ligar essa opção. O `limites.js`, se você o configurar, grava só as porcentagens, os horários de renovação e a hora da leitura.
 
-## Instalar
+## Instalar e remover
 
-Execute o `TanqueSetup.exe`, gerado como explicado em [Compilar](#compilar). Ele instala só para o usuário atual, em `%LOCALAPPDATA%\Programs\Tanque`, sem administrador.
+O programa fica em `%LOCALAPPDATA%\Programs\Tanque`. Para atualizar, abra o instalador novo por cima.
 
 Deixe o instalador sozinho em uma pasta antes de abrir. O Windows pode carregar arquivos que estejam ao lado de um programa, e a pasta de downloads costuma ter arquivos de várias origens.
-
-Como não tem assinatura digital, o SmartScreen pode avisar: clique em **Mais informações** e em **Executar assim mesmo**.
 
 Para remover, use **Configurações > Aplicativos** do Windows. Suas preferências são mantidas, caso queira instalar de novo.
 
